@@ -1,0 +1,3 @@
+Welcome to the Ilya wiki!
+
+I've no idea how to use it...
